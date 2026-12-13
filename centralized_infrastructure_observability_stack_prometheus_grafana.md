@@ -104,9 +104,3 @@ flowchart LR
 * **Zero-Cost Production Readiness:** Achieved enterprise-grade observability using open-source tooling (`Prometheus` + `Grafana OSS`) with deterministic 15-day TSDB retention and custom PromQL instrumentation, providing direct operational alignment with 24/7 L1/L2 Service Support workflows.
 
 ---
-
-## 9. ATS CV Bullets (STAR/XYZ Format)
-* **Architected and deployed a centralized, pull-based observability stack using Prometheus and Grafana OSS v13.4.0 on a resource-constrained Proxmox VE home lab**, achieving real-time 15-second telemetry across Linux hypervisor and FreeBSD edge firewall nodes within a 1.5 GB RAM LXC footprint.
-* **Hardened metric collection endpoints across Proxmox VE and OPNsense by binding `node_exporter` daemons strictly to internal LAN interfaces (`:9100`)**, eliminating WAN exposure while capturing CPU, filesystem, packet filter (`pf`), and multi-interface network bandwidth metrics.
-* **Resolved cross-OS metric schema discrepancies between Linux dashboard templates and FreeBSD kernel telemetry by authoring custom PromQL calculations**, delivering accurate real-time firewall memory utilization (`11.7%`) and unified operational visibility.
-* **Established a phased 24/7 incident readiness roadmap incorporating `up == 0` alert lifecycle validation and lightweight Grafana Loki syslog ingestion**, enabling rapid L1 triage, root-cause correlation, and structured ticket escalation.
